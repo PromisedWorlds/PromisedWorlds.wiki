@@ -2,7 +2,7 @@
 Disclaimer for PW Wiki Readers:
 TBD. Qeg is not a promised feature. Qeg is in the very early concept phase of development. Here is a following overview of the Qeg System:
 
-![](https://i.imgur.com/hY4CHID.png)
+![](https://i.imgur.com/9aFV9Fy.png)
 
 **DESCRIPTION**
 
