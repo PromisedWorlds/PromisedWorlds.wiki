@@ -1,4 +1,4 @@
-Go to github.com/PromisedWorlds/PromisedWorlds to see the older changelogs for older PromisedWorlds versions
+Go to https://github.com/PromisedWorlds/PromisedWorlds to see the older changelogs for older PromisedWorlds versions
 
 # Changelog
 ## V1.0.2:
