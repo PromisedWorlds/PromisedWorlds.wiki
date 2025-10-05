@@ -2,11 +2,11 @@
 Disclaimer for PW Wiki Readers:
 TBD. Qeg is not a promised feature. Qeg is in the very early concept phase of development. Here is a following overview of the Qeg System:
 
-![](https://i.imgur.com/9aFV9Fy.png)
+![](https://i.imgur.com/peCerqC.png)
 
 **DESCRIPTION**
 
-The Qeg System is a Binary Pair of stars, likely a Red Giant, and a White main Sequence star.
+The Qeg System is likely a White Dwarf, a star at the end of it's life.
 The only confirmed object within the system is a Acorn-Shaped Comet known as Skutt.
 
 More details will be added as development starts on Qeg, likely by the end of 2025.
