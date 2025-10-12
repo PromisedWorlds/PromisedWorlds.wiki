@@ -9,8 +9,9 @@ Dense and alien, the Tuun System is a prime destination for daring explorers. Ni
 
 **SYSTEM LAYOUT**
 
-Confirmed Planets:
-Tuun - An F3V main-sequence star. Approximately 1.5 billion years old.
+Confirmed Objects:
+
+- Tuun - An F3V main-sequence star. Approximately 1.5 billion years old.
 - Hurr - A heat-blasted venusian super-Kerbin. 40 bar at sea level.
 - Rask & Rusk - A close-binary pair of super-Kerbin planets. Tidal forces are ripping them apart.
 - Rem - A super-puff planet with deep clouds containing many warm colors.
