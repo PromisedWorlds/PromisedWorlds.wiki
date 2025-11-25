@@ -18,6 +18,7 @@ Confirmed Objects:
   - Flot - Salty ocean world. Waters are extremely buoyant. Rocks can be seen floating.
 - Verda - A tidally-locked, ferrous world. Habitable with thick forest coverage around its terminator.
 - Puf - A cold tundra world with a pupil-like superocean home to treacherous depths.
+- Skut - A large strangely shaped asteroid that has a highly eccentric orbit.
 
 
 Further Analysis/Pending Addition:
