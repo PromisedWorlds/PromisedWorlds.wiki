@@ -1,72 +1,50 @@
 # The Debdeb System
 
-![](https://i.imgur.com/aCDOT5f.png)
+![](https://i.imgur.com/l3L4Ner.jpeg)
 
 **DESCRIPTION**
 
-Centered within a vast protoplanetary disk, the Debdeb System is a young star system only a few light-years from Kerbol. Debdeb's planets are a glimpse of a distant past: there's Charr, a fiery, iron-bound ancestor of Moho; Gurdamma, a cratered oasis teeming with the ingredients for life; Ovin, a superheavy wasteland with gorgeous rings; and much, much more. 
+Centered within a vast protoplanetary disk, the Debdeb System is a young star system only a few light-years from Kerbol. Debdeb's planets are a glimpse of a distant past: there's Charr, a fiery, iron-bound ancestor of Moho; Gurdamma, a cratered oasis teeming with the ingredients for life; Ovin, a superheavy wasteland with gorgeous rings; and much, much more. Want to surf on the **MASSIVE** low-gravity cliffs of Axod? Dive into the storms of Dorau? or perhaps witness the Cryovolcanoes of Bis? in Debdeb, you'll feel right at home!
 
 **SYSTEM LAYOUT**
 
 Debdeb - A young G-type main-sequence star.
+
 - Charr - A heat-blasted world of metallic iron. The first planet from Debdeb.
-  
-![](https://i.imgur.com/YhJCSDO.png)
-- Ovin - A chthonian super-Kerbin with 4 times Kerbin's gravity, a striking ring, and a thin atmosphere.
-  
-![](https://i.imgur.com/u0qI2WM.png)
+![](https://i.imgur.com/GWGmpqt.jpeg)
+
+- Ovin - A chthonian super-Kerbin with 4 times Kerbin's gravity, a striking ring, and a thin yellow-green atmosphere.
+![](https://i.imgur.com/KCyz8ff.png)
+
 - Gurdamma - A young Kerbin-like planet. Its surface is heavily cratered and geologically active with many volcanoes.
-  
-![](https://i.imgur.com/1cp87HO.png)
+![](https://i.imgur.com/kkhZGRO.jpeg) 
+
   - Donk - A large moon that orbits between Gurdamma's two rings. It has formed recently from a collision between Gurdamma and another body.
-    
-![](https://i.imgur.com/M0srg7s.png)
-  - Kevba's Anomaly - A wormhole that connects the Kerbolar system with the Debdeb system. Its other side is located in Dres orbit.
+![](https://i.imgur.com/dMnJxub.jpeg)  
+  - Kevba's Anomaly - A wormhole that connects the Kerbolar system with the Debdeb system. Its other side is located in Dres orbit. (Only existing via enabling wormholes.)
+(No image provided for Wormholes)
   - Gup - A tiny chunk of rock in a highly eccentric orbit. It spins rapidly, which has flattened it into a disk shape.
+![](https://i.imgur.com/Uv66M0H.png)
     
-![](https://i.imgur.com/vZd1HHB.png)
-- Lapat - A cold, rusty planet. It has an oxygenated atmosphere and water oceans, making it suitable for life.
-  
-![](https://i.imgur.com/okL3KUt.png)
-- Glumo - A bold gas giant reminiscent of a sunset.
-  
-![](https://i.imgur.com/UIpzHgb.png)
-  - Noj - A little ring shephard
- 
-![](https://i.imgur.com/OtR4AyO.png)
-  - Shana - A moon with an equatorial ridge of accreted ring dust
 
-![](https://i.imgur.com/CYE0TTJ.png)
-  - Kleid - A moon of deep canyons and winding trenches
+- Lapat - A cold desert-like CO2 planet with massive mesas. Similar and analogous to Tatooine, without the oxygen.
 
-![](https://i.imgur.com/i12vCVm.png)
-  - Merbel - A vibrant oceanic moon teeming with glacial mystery
+(No image as Lapat is still WIP)
 
- ![](https://i.imgur.com/hLmNPVb.png)
-  - Diros
-    
-![](https://i.imgur.com/ld30ALy.png)
-  - Jut
-  
-![](https://i.imgur.com/caTGcN0.png)
-- Axod - A vibrant blue gas giant with a thin ring.
-  
-![](https://i.imgur.com/aYeVpBI.png)
-  - Umod - A young icy moon that was re-formed after a collision with another object.
-    
-![](https://i.imgur.com/7fKq5zJ.png)
-  - Mesma - A large icy moon. Half ice and half rock. Its surface is covered in deep cracks.
-    
-![](https://i.imgur.com/vHeZBs1.png)
-  - Omasa - A red rocky moon. It shares an orbit with Mesma.
-    
-![](https://i.imgur.com/8FS9RdT.png)
-  - Rosh - The largest of Axod's moons, with a thin atmosphere and many striking planitiae.
-    
-![](https://i.imgur.com/6Q5e2Oa.png)
-- Dorau - A cold, snowy planet with nitrogen seas and a puffy atmosphere.
-  
-![](https://i.imgur.com/sheAWFx.png)
-  - Bis - A minor moon of Dorau. Its surface is dark with tholins.
+- Axod - A dwarf planet residing between Lapat and Dorau. It spins so fast, causing massive cliffs. It also has a faint ring.
 
-![](https://i.imgur.com/8O3wS66.png)
+(No image as Axod is still WIP)
+
+  - Umod - A young icy moon that was re-formed after a collision with another object. Orbits Axod.
+
+(No image as Umod is still WIP)
+    
+- Dorau - A cold Neptunian gas giant on the outer edges of Debdeb. It's mostly blue and cyan.
+
+(No image as Dorau is still WIP)
+
+  - Bis - A Moon of Dorau. Its surface is dark and icy. It also has large cryovolcanic plumes stretching up into it's thin atmosphere.
+
+(No image as Bis is still WIP)
+
+*The Systems of Promised Worlds may change in-between updates. Please notify the Dev team if this is out of date, or make an issue on this repository.*
