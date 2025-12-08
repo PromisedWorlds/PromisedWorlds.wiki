@@ -8,42 +8,48 @@ Centered within a vast protoplanetary disk, the Debdeb System is a young star sy
 
 **SYSTEM LAYOUT**
 
-Debdeb - A young G-type main-sequence star.
+Debdeb - On the cosmic timescale, Debdeb is a baby star. 10 million years ago, a large cold cloud of gas and dust collapsed due to gravity and formed this orange dwarf star. Surrounding it is a proto-planetary disk containing the ingredients for new planets. Within this disk orbits 6 young planets, each with gripping stories to tell.
 
-- Charr - A heat-blasted world of metallic iron. The first planet from Debdeb.
+- Charr - Do you love sunbathing? Charr is your new best friend. This bombarded hunk of iron is snuggled up right next to Debdeb, glowing bright red from the heat. Despite being smaller than Kerbin, its mighty density gives it almost twice the gravity of Kerbin! There's likely an abundance of rare metals and materials here.
+
 ![](https://i.imgur.com/GWGmpqt.jpeg)
 
-- Ovin - A chthonian super-Kerbin with 4 times Kerbin's gravity, a striking ring, and a thin yellow-green atmosphere.
+- Ovin - A choked atmosphere, a shattered surface and gravity that will tear you to shreds. Ovin is terrifying. We don't know how a planet like it could form. Everything about it defies our understanding of terrestrial planets. Its discovery gave many scientists nightmares for weeks afterwards.
+
 ![](https://i.imgur.com/KCyz8ff.png)
 
-- Gurdamma - A young Kerbin-like planet. Its surface is heavily cratered and geologically active with many volcanoes.
+- Gurdamma - Gurdamma's bombarded surface, rapid spin and large close moon are evidence of a massive collision in the recent past. This along with its size and mass means that this young planet offers a glimpse at what early Kerbin may have looked like. Tidal forces exerted on Gurdamma from its largest moon, Donk, create giant tidal waves and extreme global volcanism. The plumes from these volcanoes reach high into the atmosphere and are one of the most prominent features when the planet is viewed from space.
+
 ![](https://i.imgur.com/kkhZGRO.jpeg) 
 
-  - Donk - A large moon that orbits between Gurdamma's two rings. It has formed recently from a collision between Gurdamma and another body.
+- Donk - Donk was allowed to be named by a public vote and is now a permanent reminder to never do that again. This young moon is constantly being squeezed and stretched by Gurdamma, causing volcanism and massive tears to open in the crust, giving us a view into the mantle. It resembles our own Mun in many ways; maria, dense crater fields, same gray color, etc. Donk has a temporary atmosphere that is getting blown into space by the solar wind.
+
 ![](https://i.imgur.com/dMnJxub.jpeg)  
-  - Kevba's Anomaly - A wormhole that connects the Kerbolar system with the Debdeb system. Its other side is located in Dres orbit. (Only existing via enabling wormholes.)
+
+- Kevba's Anomaly - A wormhole that connects the Kerbolar system with the Debdeb system. Orbits Gurdamma. Its other side is located in Dres orbit. (Only existing via enabling wormholes.)
 (No image provided for Wormholes)
-  - Gup - A tiny chunk of rock in a highly eccentric orbit. It spins rapidly, which has flattened it into a disk shape.
+
+- Gup - This little nugget was flung into a far elliptical orbit, likely after the recent collision that formed Donk. It spins very fast which has flattened it into a disk shape. Landing around the equator is extremely difficult thanks to this spin.
 ![](https://i.imgur.com/Uv66M0H.png)
     
 
-- Lapat - A cold desert-like CO2 planet with massive mesas. Similar and analogous to Tatooine, without the oxygen.
+- Lapat - Lapat's thick carbon dioxide wraps it in an eerie shroud. Through the smog, we can just about make out dots of foamy water amongst dunes of white sand. Lapat's most striking features are its great mesas that climb high into the sky, escaping the soupy environment around their bases. If you fancy a hot summer day then Lapat is the place! Unless you also fancy suffocating and being crushed like a can..... Pluses and minuses.
 
 (No image as Lapat is still WIP)
 
-- Axod - A dwarf planet residing between Lapat and Dorau. It spins so fast, causing massive cliffs. It also has a faint ring.
+- Axod - The skewed Axod spins so fast that its hemispheres have offset, creating the highest cliffs Kerbalkind has ever seen. It isn't big enough to clear a path through the protoplanetary disk, so we call it a dwarf planet. It still tries to grab debris from the disk and has decorated itself with some fancy rings.
 
 (No image as Axod is still WIP)
 
-  - Umod - A young icy moon that was re-formed after a collision with another object. Orbits Axod.
+- Umod - Umod bears many battle scars. This shattered moon of Axod is putting itself back together after a violent past. While its divets and folds don't hold a flame to its parent body, the swirling patterns and coloration make it stand out. It's oddly delicious looking...
 
 (No image as Umod is still WIP)
     
-- Dorau - A cold Neptunian gas giant on the outer edges of Debdeb. It's mostly blue and cyan.
+- Dorau - The mystical Dorau lurks amongst the dark clouds of the outer Debdeb system. Thin rings cut through the sky, colored by super-compressed methane ice. Methane is also abundant in the atmosphere and gives this ice giant its spectacular blue and cyan stripes. It's a greedy planet and has snatched the dwarf planet Bis from the outer system.
 
 (No image as Dorau is still WIP)
 
-  - Bis - A Moon of Dorau. Its surface is dark and icy. It also has large cryovolcanic plumes stretching up into it's thin atmosphere.
+- Bis - This ball of ice was named for its crinkly cantaloupe terrain and canyons resembling a crunchy ice biscuit. The crust, made of ammonia, water, and nitrogen ice, conceals the liquid ocean beneath. This ocean causes extreme cryovolcanism leading to eruptions and crimson stains across the surface, especially inside of the canyons. Large impacts have formed flat planitia around the place, reminding you of Minmus. It also has a thin atmosphere.
 
 (No image as Bis is still WIP)
 
