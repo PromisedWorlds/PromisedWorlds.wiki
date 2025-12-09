@@ -1,6 +1,6 @@
 # The Tuun System
 
-- Current image layout will be revealed shortly, Description is current plan for Tuun
+![Tuun System](https://i.imgur.com/NSmNxVD.jpeg)
 
 **DESCRIPTION**
 
@@ -34,3 +34,12 @@ Dense and alien, the Tuun System is a prime destination for daring explorers. El
 
 
 *The Systems of Promised Worlds may change in-between updates. Please notify the Dev team if this is out of date, or make an issue on this repository.*
+
+---
+
+*The Tuun system is currently a Work in Progress. The current implemented bodies as of 1.2.1 are:*
+
+- Rask/Rusk
+- Puf
+
+*Upon the release of 2.0.0, Promised Worlds will shift Glumo/Noj/Merbel from their current residences of The Debdeb System to The Tuun System, as it was in KSP 2. If you still see this message after the release of 2.0.0, please notify the Dev team, or make an issue on this repository*
