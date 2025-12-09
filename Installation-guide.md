@@ -1,5 +1,15 @@
 # Installation
 
+## System Requirements
+
+| List | Minimum | Recommended |
+|----------|----------|----------|
+| KSP Version | 1.12.x | 1.12.5 |
+| RAM | 16GB | 32GB |
+| GPU | 2GB VRAM | 4GB VRAM |
+| Storage | 5GB Free Space | 10GB Free Space |
+| Platforms | Windows | Windows (Linux/MacOS have issues when testing) |
+
 ## CKAN
 - Select "Promised Worlds - Debdeb" for the Debdeb system. CKAN will install the required dependencies.
 - Select "Promised Worlds - Tuun" for the Tuun system. CKAN will install the required dependencies.
