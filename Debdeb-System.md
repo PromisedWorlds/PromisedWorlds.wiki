@@ -12,7 +12,7 @@ Debdeb - On the cosmic timescale, Debdeb is a baby star. 10 million years ago, a
 
 - Charr - Do you love sunbathing? Charr is your new best friend. This bombarded hunk of iron is snuggled up right next to Debdeb, glowing bright red from the heat. Despite being smaller than Kerbin, its mighty density gives it almost twice the gravity of Kerbin! There's likely an abundance of rare metals and materials here.
 
-![](https://i.imgur.com/GWGmpqt.jpeg)
+![](https://i.imgur.com/WRD0j2n.png)
 
 - Ovin - A choked atmosphere, a shattered surface and gravity that will tear you to shreds. Ovin is terrifying. We don't know how a planet like it could form. Everything about it defies our understanding of terrestrial planets. Its discovery gave many scientists nightmares for weeks afterwards.
 
