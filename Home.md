@@ -16,3 +16,7 @@ Each world has been meticulously crafted to align with KSP 2 development screens
 Promised Worlds is currently in early access. Planets, moons, and other features are being added incrementally in updates. We're nearing a full release now with only a handful of features left to add. 
 
 If you want to stay up to date with progress or contribute, join our Discord server! https://discord.gg/cuY2Hx2emM
+
+*The Systems of Promised Worlds may change in-between updates. Please notify the Dev team if this is out of date, or make an issue on this repository.*
+
+*The Wiki of PW is currently for PW version 2.0.0 (Not released.), If you still see this message upon the release of 2.0.0, please notify the Dev team, or report an issue*
