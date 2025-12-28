@@ -5,6 +5,9 @@
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/PromisedWorlds/PromisedWorlds)
 ![KSP Version](https://img.shields.io/badge/KSP-1.12.x-blue.svg)
 # Promised Worlds
+
+# This Github Wiki has been depreciated for the [Promised Wiki](https://promisedworlds.github.io/PWiki/), hosted on our own website. Info on these pages **will remain out of date**, and as such, we suggest viewing the new wiki.
+
 **Promised Worlds is a faithful revival of the solar systems Intercept Games planned to release for KSP 2. Want to brave the crater lakes of Gurdamma? Launch between the molten seas of Rask and Rusk? Our team of veteran KSP 1 modders is working around the globe to bring you those experiences—and more!**
 
 So far, we have implemented the Debdeb System. The Tuun System is in the early stages of development, with a few planets implemented in development builds. The Qeg System is being conceptualized (an uncertain feature).
